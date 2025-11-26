@@ -1,0 +1,1 @@
+gemini -m "gemini-2.5-flash" -p "El juego falla si es que escribo una letra. Arréglalo y guarda el archivo."
